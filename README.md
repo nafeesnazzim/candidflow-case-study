@@ -12,7 +12,7 @@ Candidflow is a role-based recruitment tracker (Django, PostgreSQL) deployed liv
 ## AWS work I did
 - Configured IAM users, roles and policies.
 - Configured Elastic Beanstalk, EC2 and Amazon RDS (PostgreSQL) for production.
-- Replaced a $50 budget alert with a zero-spend alert, so that any spend on the credit-funded account raises an alert straight away.
+- Replaced a $50 budget alert with a zero-spend budget, to catch unexpected charges on the credit-funded account early.
 
 ## Security design I contributed to
 - Role-based access control across eight roles
